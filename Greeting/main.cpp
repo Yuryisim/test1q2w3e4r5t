@@ -9,7 +9,7 @@ void printGoodbye() {
 }
 
 int main() {
-    std::cout << "Hello, friends!\n";
+    std::cout << "Hello, team and friends!\n";
     printMessage();
     printGoodbye();
     return 0;
